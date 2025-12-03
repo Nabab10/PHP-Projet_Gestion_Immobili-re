@@ -1,0 +1,19 @@
+.info{
+    display: flex;
+    text-align: center;
+}
+.inform{
+    margin-right: 10%;
+}
+.mon .inform{
+    text-align: center;
+    display: flex;
+}
+.ordre{
+    text-align: center;
+    display: flex;
+}
+.ph{
+    width: auto;
+    height: 10%;
+}

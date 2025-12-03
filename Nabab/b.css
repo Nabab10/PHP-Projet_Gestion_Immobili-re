@@ -1,0 +1,70 @@
+/* style.css */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+   
+    margin: 20px auto;
+   
+    border-radius: 8px;
+    
+    
+}
+
+.image-section img {
+    width: 100%;
+    height: auto;
+}
+
+.info-section {
+    padding: 20px;
+    background-color: #fff;
+}
+
+h2 {
+    color: #00B98E;
+    margin: 0;
+}
+
+h3 {
+    margin: 10px 0;
+}
+
+.price {
+    font-size: 24px;
+    color: #00B98E;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.contact p {
+    margin: 10px 0;
+}
+
+.contact-info {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.button {
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    background-color: #00B98E;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+.button:hover {
+    background-color: #00B98E;
+}
+.mmpp h4{
+    margin-left: 40%;
+}
